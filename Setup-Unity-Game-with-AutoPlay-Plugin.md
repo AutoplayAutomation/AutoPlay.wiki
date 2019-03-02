@@ -23,4 +23,4 @@ IOKit.framework stored at Applications/Xcode.app/Contents/Developer/Platforms/iP
  
 After start application on mobile device, AutoPlay logo should be presented in the top left corner. 
 
-![https://github.com/AutoplayAutomation/Unity_AutoPlay_Plugin/blob/master/Documentation/img/logo.png](logo)
+![logo](https://github.com/AutoplayAutomation/Unity_AutoPlay_Plugin/blob/master/Documentation/img/logo.png)
