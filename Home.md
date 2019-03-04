@@ -9,3 +9,5 @@ AutoPlay - the tool for mobile game automation testing like "usual" tools: Appiu
 * [Setup AutoPlay on MacOS and Windows](https://github.com/AutoplayAutomation/AutoPlay/wiki/Setup-AutoPlay-on-MacOS-and-Windows)
 
 # USAGE 
+
+* [AutoPlay First Steps](https://github.com/AutoplayAutomation/AutoPlay/wiki/AutoPlay-First-Steps)
