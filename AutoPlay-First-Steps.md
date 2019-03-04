@@ -8,7 +8,7 @@
 ![Main](https://github.com/AutoplayAutomation/AutoPlay/blob/master/Documentation/img/main.png)
 
 * Select Application file (with plugin) ([UE_PLUGIN](https://github.com/AutoplayAutomation/UE4_AutoPlay_Plugin)) ([Unity_PLUGIN](https://github.com/AutoplayAutomation/Unity_AutoPlay_Plugin))
- * Click start and then click inspector button
+ * Click start and then click inspector button (eye icon)
  * Wait for game install/run
  * The inspector should be opened. Of course, if everything is ok.
 
