@@ -15,4 +15,4 @@ AutoPlay - the tool for mobile game automation testing like "usual" tools: Appiu
 
 * [AutoPlay First Steps](https://github.com/AutoplayAutomation/AutoPlay/wiki/AutoPlay-First-Steps)
 * [How to work with Inspector?](https://github.com/AutoplayAutomation/AutoPlay/wiki/How-to-work-with-Inspector%3F)
-* [Selenium Test](https://github.com/AutoplayAutomation/AutoPlay/wiki/Selenium-Test-First-Steps)
+* [Selenium Test Structure and Samples](https://github.com/AutoplayAutomation/AutoPlay/wiki/Selenium-Test-Structure-and-Samples)
