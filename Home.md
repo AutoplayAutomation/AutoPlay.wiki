@@ -14,3 +14,4 @@ AutoPlay - the tool for mobile game automation testing like "usual" tools: Appiu
 # USAGE 
 
 * [AutoPlay First Steps](https://github.com/AutoplayAutomation/AutoPlay/wiki/AutoPlay-First-Steps)
+* [How to work with Inspector?](https://github.com/AutoplayAutomation/AutoPlay/wiki/How-to-work-with-Inspector%3F)
