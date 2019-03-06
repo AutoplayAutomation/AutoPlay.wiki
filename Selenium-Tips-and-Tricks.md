@@ -13,4 +13,4 @@
             s.click();
         }'
 
-![https://github.com/AutoplayAutomation/AutoPlay/blob/master/Documentation/img/ezgif-2-84a822634122.gif](sample)
+![sample](https://github.com/AutoplayAutomation/AutoPlay/blob/master/Documentation/img/ezgif-2-84a822634122.gif)
