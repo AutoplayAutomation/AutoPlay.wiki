@@ -8,8 +8,8 @@ The left bottom area provides an element tree. After selecting an element in the
 
 Also, you can select element with the mouse (just draw a rectangle over the element)
 
-![https://github.com/AutoplayAutomation/AutoPlay/blob/master/Documentation/img/selection.png](selectia on)
+![selection](https://github.com/AutoplayAutomation/AutoPlay/blob/master/Documentation/img/selection.png)
 
 # Actions
 
-* Select element in the tree and click Touch button. - The element should be clicked on real device
+* Select element in the tree and click the Touch button. - The element should be clicked on a real device
